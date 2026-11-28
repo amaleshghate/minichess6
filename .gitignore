@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/
+logs/
+nnue/candidate.*
+nnue/history/
+native/minichess6
+native/mc6
+*.zip
+.ipynb_checkpoints/
